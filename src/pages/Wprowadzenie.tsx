@@ -26,10 +26,13 @@ export const Wprowadzenie = () => {
               i rodzicom pełny obraz postępów zawodnika.
             </p>
             <ul className="text-dark-secondary space-y-2">
-              <li>• Monitorowanie rozwoju fizycznego</li>
-              <li>• Analiza wyników testów motorycznych</li>
-              <li>• Śledzenie poziomu zmęczenia</li>
-              <li>• Rejestracja kontuzji i urazów</li>
+              <li>• Monitorowanie rozwoju fizycznego (wzrost, waga, skład ciała)</li>
+              <li>• Testy motoryczne (szybkość, siła, wytrzymałość, technika)</li>
+              <li>• Śledzenie zmęczenia i regeneracji</li>
+              <li>• Rejestracja urazów i proces leczenia</li>
+              <li>• Predykcje AI: potencjał i ryzyko kontuzji</li>
+              <li>• Analityka i raporty (indywidualne i drużynowe)</li>
+              <li>• Integracje z systemami zewnętrznymi</li>
             </ul>
           </Card>
 
@@ -41,26 +44,67 @@ export const Wprowadzenie = () => {
               <div>
                 <h4 className="font-semibold text-dark-primary mb-2">Trenerzy</h4>
                 <p className="text-sm text-dark-secondary">
-                  Kompleksowa analiza postępów zawodników, planowanie treningów,
-                  identyfikacja talentów.
+                  Analiza postępów, planowanie treningów, identyfikacja talentów, komunikacja z rodzicami.
                 </p>
               </div>
               <div>
                 <h4 className="font-semibold text-dark-primary mb-2">Rodzice</h4>
                 <p className="text-sm text-dark-secondary">
-                  Śledzenie rozwoju dziecka, komunikacja z trenerami,
-                  monitorowanie zdrowia.
+                  Śledzenie rozwoju dziecka, kontakt z trenerami, dostęp do rekomendacji zdrowotnych.
                 </p>
               </div>
               <div>
                 <h4 className="font-semibold text-dark-primary mb-2">Zawodnicy</h4>
                 <p className="text-sm text-dark-secondary">
-                  Osobisty panel do śledzenia własnych postępów i celów.
+                  Osobisty panel do śledzenia postępów, celów i rekomendacji treningowych.
+                </p>
+              </div>
+              <div>
+                <h4 className="font-semibold text-dark-primary mb-2">Eksperci</h4>
+                <p className="text-sm text-dark-secondary">
+                  Konsultacje online, przegląd danych i generowanie indywidualnych zaleceń.
+                </p>
+              </div>
+              <div>
+                <h4 className="font-semibold text-dark-primary mb-2">Administratorzy klubowi</h4>
+                <p className="text-sm text-dark-secondary">
+                  Zarządzanie strukturą klubu, rolami, dostępem i pracą trenerów.
+                </p>
+              </div>
+              <div>
+                <h4 className="font-semibold text-dark-primary mb-2">Administratorzy systemu</h4>
+                <p className="text-sm text-dark-secondary">
+                  Konfiguracja techniczna, bezpieczeństwo, pełny dostęp do systemu.
                 </p>
               </div>
             </div>
           </Card>
         </div>
+
+        <Card title="Informacje o systemie" subtitle="Producent i dane kontaktowe">
+          <div className="text-dark-secondary space-y-1">
+            <p><span className="font-semibold text-dark-primary">Producent:</span> SportPredictor Sp. z o.o.</p>
+            <p><span className="font-semibold text-dark-primary">Adres biura:</span> ul. Marii Curie-Skłodowskiej 12, 50-381 Wrocław</p>
+            <p><span className="font-semibold text-dark-primary">Kontakt:</span> biuro@potencjaldosportu.pl</p>
+          </div>
+        </Card>
+
+        <Card title="Cel systemu" subtitle="Najważniejsze założenia">
+          <ul className="text-dark-secondary space-y-2">
+            <li>• Wczesna identyfikacja talentów</li>
+            <li>• Personalizacja treningu</li>
+            <li>• Ograniczanie ryzyka kontuzji</li>
+            <li>• Współpraca wszystkich ról w jednym systemie</li>
+          </ul>
+        </Card>
+
+        <Card title="Moduły systemu" subtitle="Przegląd funkcjonalny">
+          <ul className="text-dark-secondary space-y-2">
+            <li>• Growth • Motor • Fatigue • Injuries • AI</li>
+            <li>• Analityka i raporty • Baza danych • Subskrypcje</li>
+            <li>• Integracje • Pomoc i wsparcie • Eksperci i szkolenia</li>
+          </ul>
+        </Card>
 
         <Card
           title="Sekcja ze screenshotami"
