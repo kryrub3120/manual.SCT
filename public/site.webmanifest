@@ -1,0 +1,29 @@
+{
+  "name": "Soccer Talent Predictor v.1.0 Manual",
+  "short_name": "STP Manual",
+  "description": "Oficjalny podręcznik użytkownika Soccer Talent Predictor v.1.0 — instrukcje, integracje i przewodniki krok po kroku",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png", 
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["sports", "utilities", "productivity"]
+}

@@ -5,6 +5,7 @@
 @layer base {
   html {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
   }
 
   body {
@@ -41,5 +42,12 @@
 
   .input-primary {
     @apply bg-dark-secondary border border-gray-600 rounded-lg px-3 py-2 text-dark-primary placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent;
+  }
+}
+
+@layer utilities {
+  /* Offset anchors for fixed navbar (~64px) */
+  .anchor-offset {
+    scroll-margin-top: 80px;
   }
 }

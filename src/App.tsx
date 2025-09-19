@@ -11,6 +11,7 @@ import { Kontuzje } from './pages/Kontuzje';
 import { Predykcje } from './pages/Predykcje';
 import { AnalitykaIRaporty } from './pages/AnalitykaIRaporty';
 import { BazaDanych } from './pages/BazaDanych';
+import { IntegracjeIWspolpraca } from './pages/IntegracjeIWspolpraca';
 import { SubskrypcjeIPlatnosci } from './pages/SubskrypcjeIPlatnosci';
 import { FAQ } from './pages/FAQ';
 import { BezpieczenstwoIRODO } from './pages/BezpieczenstwoIRODO';
@@ -51,6 +52,7 @@ function App() {
               <Route path="/moduly/predykcje" element={<Predykcje />} />
               <Route path="/moduly/analiza-raporty" element={<AnalitykaIRaporty />} />
               <Route path="/moduly/baza-danych" element={<BazaDanych />} />
+              <Route path="/moduly/integracje-wspolpraca" element={<IntegracjeIWspolpraca />} />
               <Route path="/subskrypcje-platnosci" element={<SubskrypcjeIPlatnosci />} />
               <Route path="/faq" element={<FAQ />} />
               <Route path="/bezpieczenstwo-rodo" element={<BezpieczenstwoIRODO />} />
